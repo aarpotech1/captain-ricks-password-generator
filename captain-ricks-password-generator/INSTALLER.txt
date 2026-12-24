@@ -1,0 +1,28 @@
+INSTALLER — Captain Rick's Autonomous Password Generator
+AARPOTECH house form: teleported, not delivered.
+
+This package is a ZIP. The program is $1 — one dollar — and
+there is nothing to sign into.
+
+TO INSTALL
+  1. Unzip the package where you keep your programs.
+  2. That's the install. The program is the folder.
+
+TO RUN
+  * With Python 3 (free):  python3 captain_ricks_password_generator.py
+    opens the panel on your own machine at
+    http://127.0.0.1:8741/password-generator-panel.html
+  * Or open password-generator-panel.html in any browser —
+    the panel works on its own, the same secure way.
+
+TO UPDATE
+  Put house update packages (from AARPOTECH on GitHub) in the
+  updates/ folder, then run with --apply-updates, or tap the
+  UPDATES button in the panel. Every package is fingerprint-
+  checked (SHA-256) before it lands; a bad one is refused whole.
+  Updates are free.
+
+TO UNINSTALL
+  Delete the folder. The program wrote nothing anywhere else —
+  it stores nothing, sends nothing, and logs nothing, so there
+  is nothing to clean up after it.

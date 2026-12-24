@@ -1,0 +1,25 @@
+CREDITS — CAPTAIN RICK'S PASSWORD GENERATOR
+Every person and project whose work helped build her, named with
+what they gave and under what license. Nobody's work rides in her
+unnamed. (The Captain's acknowledgment law, Dec 23, 2026.)
+
+UPDATE +0.1 — NOTES & CREDITS UPDATE, December 23, 2026: her papers record this as the +0.1 Notes & Credits Update (no version number stood on her papers to bump).
+
+THE MAKERS
+  Captain Rick of AARPOTECH — design, direction, and the word on
+  every build. Sunny at the desk — build and papers. AARPOTECH's own
+  code rides under the license in this folder.
+
+BORROWINGS
+  None. No third-party code rides in her — her randomness is Python's
+  standard-library `secrets` module and nothing else, and her papers
+  record the grep proof that she stores, sends, and logs nothing.
+
+LANGUAGES & PLATFORMS — THANKED BY NAME
+  Python — the Python Software Foundation and the Python community
+  (python.org). Her core is written in Python.
+  The web platform — HTML, CSS, and JavaScript, the open standards
+  kept by the W3C and the WHATWG. Her face is written in them.
+
+THE HOUSE'S OWN WORK
+  Passwords up to 8 characters (~51.7 bits, printed honestly on her face), generated on your own machine, kept nowhere. Self-test 15/15 at build.
