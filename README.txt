@@ -99,3 +99,5 @@ FILES IN THIS PACKAGE
 
 Captain Rick's Autonomous Password Generator, by AARPOTECH.
 Password generator for all — guaranteed.
+
+A free cookie rides in every package from this house — the Captain's gift, an open invitation. It is offered, never forced: ACCEPT ALL COOKIES takes it, REJECT ALL COOKIES leaves it. See COOKIE-CONSENT.txt.
