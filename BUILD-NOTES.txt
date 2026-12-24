@@ -1,0 +1,58 @@
+BUILD NOTES — Captain Rick's Autonomous Password Generator
+AARPOTECH, December 23, 2026
+
+THE CAPTAIN'S WORDS THE BUILD STANDS ON
+  * "Make your own passwords without trying to make up a name
+    all day for yourself" — the program generates on its own.
+  * Names too: "make a name for yourself... for your video games,
+    or to secure your finances — just generate your new name and
+    you're all set for your game." (Name mode + paired mode.)
+  * Purpose: for the people who need help — "that way they can
+    have their own password and be secured with encrypted
+    technology that we provide." The panel is the easiest in the
+    fleet on purpose: simple words, big buttons, no jargon walls.
+  * "Free password generator for all the passwords, guaranteed."
+    PRICE: FREE. Tagline: "Free password generator for all —
+    guaranteed." Unlimited generation, no caps in the program.
+  * "Put all the cryptology in and make it generate — symbols
+    and numbers and the letters and all that." Full cryptographic
+    generation; the full character set in the mix.
+  * THE EIGHT, SETTLED BY THE CAPTAIN: passwords run UP TO 8
+    CHARACTERS LONG. The strength readout stays honest about
+    what eight measures (about 52 bits from the full pool).
+
+EDUCATIONAL STUDY (SourceForge — the Captain's approved
+free-code source; studied Dec 23, 2026, for educational purposes)
+  * KeePass Password Safe (GPL) — its generator's layout: a length
+    control, character-set checkboxes, an estimated-entropy
+    readout. Lesson taken: show the strength number, plain.
+  * Password Tech / PwTech, formerly PWGen for Windows (GPL,
+    Christian Thöing) — manual studied: classical passwords from
+    chosen sets, an "exclude ambiguous characters" checkbox row,
+    generating large amounts at once. Lessons taken: the
+    look-alike switch and the batch count.
+  * pwgen (GPL, Theodore Ts'o) — manual studied: toggles for
+    numerals/c capitals/symbols, -B for ambiguous, -N for count,
+    and its plain warning that pronounceable is not the same as
+    secure; secure mode draws on the OS's own randomness. Lesson
+    taken: cryptographic randomness only — no pronounceable
+    shortcut dressed up as strength.
+  WHAT RODE IN: ideas about controls and honesty, nothing else.
+  No code, no word lists, no tables were copied from any of them;
+  every line of this program is AARPOTECH's own, and their GPL
+  does not ride in because none of their work does. Their names
+  are recorded here and in the panel's About window, in thanks.
+
+THE HONEST TECHNOLOGY LINE
+  Passwords are GENERATED with cryptographic technology
+  (operating-system secure randomness via Python `secrets` and
+  Web Crypto). The program stores nothing, so there is nothing
+  of the user's to encrypt at rest — the papers say exactly that
+  rather than dressing storage-encryption claims over a program
+  that keeps nothing.
+
+VERIFIED AT BUILD (bench Python 3.14.11)
+  See the delivery report for the run counts: compile of both
+  Python files, the program's own self-test, an update-package
+  tamper test (a falsified package refused whole), and the
+  no-storage grep proof over the generator path.
