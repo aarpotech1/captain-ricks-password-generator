@@ -15,4 +15,4 @@ updates/APPLIED.txt (program state only — never anything the
 program generated; it generates nothing it keeps).
 
 Updates come from the house only (AARPOTECH on GitHub) and are
-free, like the program.
+free.

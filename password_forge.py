@@ -1,6 +1,6 @@
 """PASSWORD FORGE — the heart of Captain Rick's Autonomous Password
 Generator, an AARPOTECH program built at Captain Rick's word
-(2026-12-23). Free password generator for all — guaranteed.
+(2026-12-23). Password generator for all — guaranteed.
 
 This module makes two things, and only two things:
 

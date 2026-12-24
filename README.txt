@@ -1,9 +1,9 @@
 CAPTAIN RICK'S AUTONOMOUS PASSWORD GENERATOR
 by AARPOTECH (est. 2002), Lansing, Michigan
 
-Free password generator for all — guaranteed.
-PRICE: FREE. No charge, no limit — make all the passwords and
-names you need.
+Password generator for all — guaranteed.
+PRICE: $1. One dollar — and no limit: make all the passwords
+and names you need.
 
 =================================================================
 WHY THIS PROGRAM EXISTS
@@ -12,8 +12,8 @@ Some folks need a hand with passwords. That's who this is for:
 a person who needs help can have a password of their own — and a
 name of their own — made with the cryptographic technology
 AARPOTECH provides, without sitting all day trying to invent
-one. Simple words, big buttons, no jargon walls. Free, for
-everybody. That's the whole idea.
+one. Simple words, big buttons, no jargon walls. One dollar,
+for everybody. That's the whole idea.
 
 =================================================================
 WHAT IT MAKES
@@ -81,7 +81,7 @@ This program takes update packages from the house (AARPOTECH
 on GitHub) through the updates/ shelf: each package carries a
 SHA-256 fingerprint for every file, is verified whole before
 anything lands, and a tampered package is refused whole.
-Updates are free, like the program.
+Updates are free.
 
 =================================================================
 FILES IN THIS PACKAGE
@@ -98,4 +98,4 @@ FILES IN THIS PACKAGE
   LICENSE.txt                          the AARPOTECH license
 
 Captain Rick's Autonomous Password Generator, by AARPOTECH.
-Free password generator for all — guaranteed.
+Password generator for all — guaranteed.

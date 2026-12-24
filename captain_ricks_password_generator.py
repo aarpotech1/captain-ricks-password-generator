@@ -1,14 +1,14 @@
 """CAPTAIN RICK'S AUTONOMOUS PASSWORD GENERATOR — an AARPOTECH
 program, named and built at Captain Rick's word (2026-12-23).
-Free password generator for all — guaranteed.
+Password generator for all — guaranteed.
 
 WHY IT EXISTS, in the Captain's purpose: there are people who
 need help with passwords. This program is for them — so a person
 can have a password of their own, and a name of their own, made
 with the cryptographic technology AARPOTECH provides, without
 sitting all day trying to invent one. Simple words, big buttons,
-no jargon walls. FREE, for everybody, with no limit on how many
-passwords or names a person makes.
+no jargon walls. ONE DOLLAR, for everybody, with no limit on how
+many passwords or names a person makes.
 
 WHAT IT MAKES
   * PASSWORDS — up to 8 characters long (the Captain's rule), the
@@ -200,7 +200,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(
         prog="captain-ricks-password-generator",
         description="Captain Rick's Autonomous Password Generator — "
-                    "free password generator for all — guaranteed.")
+                    "password generator for all — guaranteed.")
     ap.add_argument("--password", action="store_true", help="make password(s)")
     ap.add_argument("--names", action="store_true", help="make name candidates")
     ap.add_argument("--pair", action="store_true", help="make a name + password set")

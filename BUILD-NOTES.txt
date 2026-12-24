@@ -56,3 +56,14 @@ VERIFIED AT BUILD (bench Python 3.14.11)
   Python files, the program's own self-test, an update-package
   tamper test (a falsified package refused whole), and the
   no-storage grep proof over the generator path.
+
+ADDENDUM — THE CAPTAIN'S ORDER, DECEMBER 23, 2026 (20:39)
+  "Package that password generator for a dollar. Send it out.
+  It's good to go. Do our artistic license on it."
+  The price is now $1, superseding the free ruling recorded
+  above. With the price changed, the word "Free" came off the
+  tagline: it now reads "Password generator for all —
+  guaranteed." — on the panel, in the README, and in the
+  papers. Updates stay free. The AARPOTECH artistic license
+  (the Attribution License) was verified aboard the package,
+  full text, before the repackage.
